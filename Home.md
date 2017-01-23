@@ -44,7 +44,7 @@ Ideal implementation (?):
     <option><img src="images/griffindor-shield.png"></option>
     <option><img src="images/hufflepuff-shield.png"></option>
     <option><img src="images/ravenclaw-shield.png"></option>
-    <option><img src="images/salazar-shield.png"></option>
+    <option><img src="images/slytherin-shield.png"></option>
     <button goto="waiting">Done</button>
   </full-screen-picker>
 </scene>
