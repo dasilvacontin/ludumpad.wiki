@@ -40,7 +40,7 @@ Ideal implementation (?):
 
 <scene id="pick-house">
   <full-screen-picker>
-    <h1>Choose your Hourse!</h1>
+    <h1>Choose your House!</h1>
     <option><img src="images/griffindor-shield.png"></option>
     <option><img src="images/hufflepuff-shield.png"></option>
     <option><img src="images/ravenclaw-shield.png"></option>
