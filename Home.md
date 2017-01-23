@@ -1,1 +1,1 @@
-Welcome to the ludumpad wiki!
+## Goals as a Library (dev-wise)
