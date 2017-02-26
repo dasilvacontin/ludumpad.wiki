@@ -1,3 +1,19 @@
+> What are you doing that nobody else has done before?
+
+1. Providing an always-ready solution for party gaming.
+2. Creating a touchscreen-based gamepad with a delightful user experience.
+
+> Challenges for #1
+
+- The solution should work when there's no internet connection. WebRTC requires an internet connection for the initial negotiation. It could only work if the game itself acts as a server for serving the gamepad's html/assets and handling the sockets. (Research how WebRTC behaves when both users are under the same LAN)
+- Simple layout design system, which can be modified on the fly
+
+> Challenges for #2
+
+- Jump & Shoot
+- Avoiding misstaps
+- Visually attractive. Just by looking at each input component you should be able to tell how to use it. It should remind you of an actual gamepad, and pack some nostalgia.
+
 ### Goals as a Product (user-wise)
 
 ### Goals as a Library (dev-wise)
