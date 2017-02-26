@@ -10,7 +10,7 @@
 
 > Challenges for #2
 
-- Jump & Shoot
+- Jump & Shoot problem. How can I shoot while jumping? (using only the right hand). Ideas: detect area of touch (not yet possible in HTML5). Zig-zagging between buttons.
 - Avoiding misstaps
 - Visually attractive. Just by looking at each input component you should be able to tell how to use it. It should remind you of an actual gamepad, and pack some nostalgia.
 
