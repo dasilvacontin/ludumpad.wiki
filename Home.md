@@ -72,3 +72,5 @@ Ideal implementation (?):
 ```
 
 Thoughts. This HTML stuff is overcomplicating the solution, and not even the main goal of the project. You can show the tutorial on the big screen, not a big deal. The dream is to be able to play looking at the same screen, interacting with the other people. Not isolating ourselves in our own individual screen.
+
+Inspiration: http://firstround.com/review/six-steps-to-superior-product-prototyping-lessons-from-an-apple-and-oculus-engineer/
