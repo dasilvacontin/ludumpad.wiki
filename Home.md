@@ -3,6 +3,33 @@
 1. Providing an always-ready solution for party gaming.
 2. Creating a touchscreen-based gamepad with a delightful user experience.
 
+# Always-ready solution for party gaming
+
+Flow for creating a game session:
+
+```js
+let server = discoverServerInLAN()
+
+
+Has-Internet
+Doesn't-Have-Internet
+
+1. All devices are connected to the same router (don't care about internet availability)
+  
+  Controllers discover the server address via a broadcast discovery message. (Can be done in browsers by sending a request to each unique address in the LAN!..)
+
+  Typical case: game is hosted on a console/pc at someone's home.
+
+3. Some or all devices are *not* connected to the same router (
+
+2. Some or all devices are connected to a mobile network
+
+  WebRTC. Signaling via well-known LudumPad server using a shorturl (that can be read through a QR).
+
+  Typical case: game is hosted on a tablet and a phone is used as an additional controller.
+
+2. No internet is available
+  
 > Challenges for #1
 
 - The solution should work when there's no internet connection. WebRTC requires an internet connection for the initial negotiation. It could only work if the game itself acts as a server for serving the gamepad's html/assets and handling the sockets. (Research how WebRTC behaves when both users are under the same LAN)
