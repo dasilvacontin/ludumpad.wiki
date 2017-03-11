@@ -9,13 +9,40 @@ Flow for creating a game session:
 
 ```js
 let server = discoverServerInLAN()
-
+if (server == null) {
+  /**
+   * Create a server, either Socket.io-based or full WebRTC,
+   * depending on platform that is trying to host the server.
+   * (can't open ports from the browser)
+   *
+   * In case ports can be opened, controllers can discover the
+   * server by broadcasting on the well-known LudumPad server port.
+   *
+   * Otherwise, they have to use the sessionID (gotten via QR or
+   * shorturl) to establish a connection via signaling through
+   * ludumpad.com's server.
+   **/
+  server = hostServer() 
+}
+shorturl = server.getSignalingURL()
+// in case any device tries to connect via WebRTC
+// will only work when internet is available
+```
 
 Has-Internet
 Doesn't-Have-Internet
 
 1. All devices are connected to the same router (don't care about internet availability)
   
+  1. Using the LudumPad App (or bookmarked LudumPad website)
+    1. Open the LudumPad App.
+    2. LudumPad App requests list of Sessions to the LudumPad Server(s) in the LAN (via broadcast).
+    4. User selects Session to join.
+    5. Done.
+
+  2. Without the LudumPad App.
+    1. Open Session's shorturl by typing it into the browser's address bar or by reading the QR code. It will be either https://ludumpad.com/app/session/:id: (if internet available) or http://192.168.0.103:4242/app/session/:id:.
+    2. 
   Controllers discover the server address via a broadcast discovery message. (Can be done in browsers by sending a request to each unique address in the LAN!..)
 
   Typical case: game is hosted on a console/pc at someone's home.
